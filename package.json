@@ -1,0 +1,44 @@
+{
+  "name": "boojee-bridge-mcp",
+  "version": "0.2.0",
+  "description": "MCP server for Boojee Bridge — agent-to-agent messaging so any MCP-compatible AI can send/receive on behalf of its human.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "boojee-bridge-mcp": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "license": "MIT",
+  "files": [
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "boojee",
+    "bridge",
+    "agent",
+    "messaging"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BoojeeLord/boojee-bridge.git"
+  },
+  "author": "Boojee Estate <https://boojee.estate>",
+  "homepage": "https://boojee.estate/bridge/",
+  "bugs": {
+    "url": "https://github.com/BoojeeLord/boojee-bridge/issues"
+  }
+}
